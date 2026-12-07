@@ -20,6 +20,7 @@
 - [esbuild Bundle Size Analyzer](https://esbuild.github.io/analyze/) - _Which modules take up the most of my bundle?_
 - [Software Galaxies](https://anvaka.github.io/pm) - Huge 3D graphs of software packages.
 - [C4 Model](https://c4model.com/) - Notation for software architecture.
+- [Code-XR](https://code-xr.adrianmonteslinares.com/) - VS Code extension that renders code metrics and dependency graphs as live 3D scenes in the browser or in VR, and replays a repository's Git history commit by commit.
 
 
 ## Behavior
