@@ -17,6 +17,7 @@
 - [EFCorePowerTools](https://github.com/ErikEJ/EFCorePowerTools) - A set of tools for Entity Framework Core containing a model visualizer outputing [DGML](https://learn.microsoft.com/en-us/visualstudio/modeling/directed-graph-markup-language-dgml-reference).
 - [npmgraph.js](https://npmgraph.js.org/) - Dependencies of npm packages as directed graphs.
 - [dependency-cruiser](https://www.npmjs.com/package/dependency-cruiser) - Dependencies between JS/TS/etc. modules.
+- [Mirroll](https://parang1928-code.github.io/mirroll/atlas.html) - The few files a JS/TS/Python codebase leans on, found from its import graph, with an atlas of 52 open-source projects.
 - [esbuild Bundle Size Analyzer](https://esbuild.github.io/analyze/) - _Which modules take up the most of my bundle?_
 - [Software Galaxies](https://anvaka.github.io/pm) - Huge 3D graphs of software packages.
 - [C4 Model](https://c4model.com/) - Notation for software architecture.
