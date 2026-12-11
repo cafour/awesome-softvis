@@ -32,6 +32,7 @@
 
 - [Gource](https://gource.io/) - Animated graphs of changes in a version-controlled repo.
 - [git-truck](https://github.com/git-truck/git-truck) - Truckload of visualization of Git repos.
+- [Gitropolis](https://github.com/Feynman-13/gitropolis) - Turn any Git repository into a living isometric city in one self-contained, offline HTML file; commits become traffic and a time machine, contributors become landmarks.
 
 
 ## Contribute
